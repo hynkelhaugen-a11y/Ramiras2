@@ -1,84 +1,618 @@
-<div class="hotstuff">
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <h2>🔥 Hot Stuff</h2>
-    <p class="intro">
-        Reviews, discoveries and heritage stories from the Ramiras archives.
-    </p>
+<title>Ramiras Heritage Archive</title>
 
-    <!-- BOOKS -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <div class="category books">
-        <h3>📚 Book Reviews</h3>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-        <div class="article">
-            <h4>Ragnhild Tregagås</h4>
-            <p>
-                Les den skremmende og groteske historien om Norges første hekseprosess i bygdene min farfar bodde som liten.
-            </p>
+<style>
 
-            <a href="https://sagablikk.blogspot.com/2026/10/ragnhild-tregagas-norges-frste.html" class="smallbutton">Read More</a>
-        </div>
+:root{
+    --dark:#16202a;
+    --gold:#c8a55a;
+    --cream:#f8f5ef;
+    --light:#ffffff;
+    --text:#2c2c2c;
+    --shadow:0 8px 25px rgba(0,0,0,.08);
+}
 
-    </div>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
 
-    <!-- NEWS -->
+body{
+    font-family:'Inter',sans-serif;
+    background:var(--cream);
+    color:var(--text);
+    line-height:1.7;
+}
 
-    <div class="category news">
-        <h3>📰 Interesting News</h3>
+/* HEADER */
 
-        <p>
-            Recent discoveries, unusual stories, chess news,
-            music news and other interesting findings.
-        </p>
+header{
+    position:absolute;
+    width:100%;
+    z-index:100;
+}
 
-        <a href="#" class="smallbutton">Latest News</a>
-    </div>
+nav{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px;
+}
 
-    <!-- HERITAGE -->
+.logo{
+    font-family:'Playfair Display',serif;
+    font-size:1.6rem;
+    font-weight:900;
+    color:white;
+}
 
-    <div class="category heritage">
-        <h3>🏛 Heritage Articles</h3>
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
 
-        <div class="heritage-grid">
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+}
 
-            <div class="heritage-card">
-                <h4>Article One</h4>
+/* HERO */
 
-                <p>
-                    Sjekk historien om Hulleborg og kokeboken!.
-                </p>
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.55),
+    rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1516542076529-1ea3854896f2?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+}
 
-                <a href="https://haugen-hiim-offentlig.appreciativefir2.chatgpt.site/hiim.html#hulleborg" class="smallbutton">Open Article</a>
-            </div>
+.hero-content{
+    max-width:900px;
+}
 
-            <div class="heritage-card">
-                <h4>Article Two</h4>
+.hero h1{
+    font-family:'Playfair Display',serif;
+    font-size:5rem;
+    color:white;
+    margin-bottom:20px;
+}
 
-                <p>
-                    Les historien om Stavangers første plateartist!.
-                </p>
+.hero p{
+    font-size:1.3rem;
+    color:#f0f0f0;
+    margin-bottom:40px;
+}
 
-                <a href="https://haugen-hiim-offentlig.appreciativefir2.chatgpt.site/henriksen.html#jens-andreas-larsen" class="smallbutton">Open Article</a>
-            </div>
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    transition:.3s;
+    margin:10px;
+}
 
-            <div class="heritage-card">
-                <h4>Article Three</h4>
+.btn-primary{
+    background:var(--gold);
+    color:white;
+}
 
-                <p>
-                    Fra Skjørestad til Hospitalgata og den Kombinerede Innretning.
-                </p>
+.btn-secondary{
+    border:2px solid white;
+    color:white;
+}
 
-                <a href="https://haugen-hiim-offentlig.appreciativefir2.chatgpt.site/henriksen.html#siri-johanna" class="smallbutton">Open Article</a>
-            </div>
+.btn:hover{
+    transform:translateY(-3px);
+}
 
-        </div>
+/* SECTION */
 
-        <a class="mainbutton"
-           href="https://haugen-hiim-offentlig.appreciativefir2.chatgpt.site/"
-           target="_blank">
-           Open Heritage Chronicle
-        </a>
+section{
+    padding:100px 20px;
+}
 
-    </div>
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-family:'Playfair Display',serif;
+    font-size:3rem;
+    color:var(--dark);
+}
+
+.section-title p{
+    margin-top:10px;
+    color:#666;
+}
+
+/* FEATURED */
+
+.featured{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.featured img{
+    width:100%;
+    border-radius:20px;
+}
+
+.featured-text h3{
+    font-family:'Playfair Display', serif;
+    font-size:2.5rem;
+    margin-bottom:20px;
+}
+
+/* CARDS */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:35px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+
+.card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:25px;
+}
+
+.card-content h3{
+    font-family:'Playfair Display',serif;
+    margin-bottom:10px;
+}
+
+.card-content a{
+    display:inline-block;
+    margin-top:15px;
+    color:var(--gold);
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* TIMELINE */
+
+.timeline{
+    position:relative;
+    max-width:900px;
+    margin:auto;
+}
+
+.timeline::before{
+    content:'';
+    position:absolute;
+    left:50%;
+    top:0;
+    width:4px;
+    height:100%;
+    background:var(--gold);
+}
+
+.event{
+    width:50%;
+    padding:20px 40px;
+    position:relative;
+}
+
+.event:nth-child(odd){
+    left:0;
+    text-align:right;
+}
+
+.event:nth-child(even){
+    left:50%;
+}
+
+.event::before{
+    content:'';
+    position:absolute;
+    width:18px;
+    height:18px;
+    background:var(--gold);
+    border-radius:50%;
+    top:30px;
+}
+
+.event:nth-child(odd)::before{
+    right:-11px;
+}
+
+.event:nth-child(even)::before{
+    left:-7px;
+}
+
+.year{
+    color:var(--gold);
+    font-weight:700;
+}
+
+/* LIBRARY */
+
+.library{
+    background:var(--dark);
+    color:white;
+}
+
+.library .section-title h2{
+    color:white;
+}
+
+.library-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+}
+
+.library-item{
+    background:rgba(255,255,255,.06);
+    padding:40px;
+    text-align:center;
+    border-radius:15px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#111;
+    color:white;
+    padding:70px 20px;
+}
+
+.footer-grid{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:40px;
+}
+
+footer h4{
+    margin-bottom:15px;
+    color:var(--gold);
+}
+
+footer ul{
+    list-style:none;
+}
+
+footer li{
+    margin:10px 0;
+}
+
+footer a{
+    color:#ddd;
+    text-decoration:none;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.hero h1{
+    font-size:3rem;
+}
+
+.featured{
+    grid-template-columns:1fr;
+}
+
+.timeline::before{
+    left:20px;
+}
+
+.event{
+    width:100%;
+    left:0 !important;
+    text-align:left;
+    padding-left:60px;
+}
+
+.event::before{
+    left:12px !important;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">Ramiras Archive</div>
+
+<ul>
+<li><a href="#">Forside</a></li>
+<li><a href="#">Historier</a></li>
+<li><a href="#">Slektsforskning</a></li>
+<li><a href="#">Arkiv</a></li>
+<li><a href="#">Kontakt</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Ramiras Heritage Archive</h1>
+
+<p>
+Historier, slektsforskning, lokalhistorie og glemte skjebner
+fra Stavanger og Rogaland.
+</p>
+
+<a href="#" class="btn btn-primary">
+Utforsk arkivet
+</a>
+
+<a href="#" class="btn btn-secondary">
+Nyeste artikler
+</a>
 
 </div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<div class="featured">
+
+<img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=1200&q=80">
+
+<div class="featured-text">
+
+<h3>Ukens hovedsak</h3>
+
+<h3>Ragnhild Tregagås</h3>
+
+<p>
+Historien om Norges første dokumenterte hekseprosess og et
+unikt innblikk i middelalderens tro, frykt og rettsvesen.
+</p>
+
+<a href="#" class="btn btn-primary">
+Les artikkelen
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Utvalgte historier</h2>
+
+<p>De mest populære artiklene fra arkivet</p>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1000&q=80">
+
+<div class="card-content">
+<h3>Hulleborg</h3>
+<p>Forhistorisk forsvarsanlegg og et viktig kulturminne.</p>
+<a href="#">Les mer →</a>
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1000&q=80">
+
+<div class="card-content">
+<h3>Stavangers første plateartist</h3>
+<p>En glemt pioner i norsk musikkhistorie.</p>
+<a href="#">Les mer →</a>
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1000&q=80">
+
+<div class="card-content">
+<h3>Hospitalgata</h3>
+<p>Historier fra gamle Stavanger gjennom flere hundre år.</p>
+<a href="#">Les mer →</a>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Lokalhistorisk tidslinje</h2>
+
+</div>
+
+<div class="timeline">
+
+<div class="event">
+<div class="year">1200</div>
+<h3>Middelalderen</h3>
+<p>Stavanger vokser som kirkelig sentrum.</p>
+</div>
+
+<div class="event">
+<div class="year">1560</div>
+<h3>Handelsvekst</h3>
+<p>Sjøfarten skaper ny velstand.</p>
+</div>
+
+<div class="event">
+<div class="year">1800</div>
+<h3>Byutvikling</h3>
+<p>Byen ekspanderer utenfor sentrum.</p>
+</div>
+
+<div class="event">
+<div class="year">1900</div>
+<h3>Industrialisering</h3>
+<p>Nye arbeidsplasser endrer samfunnet.</p>
+</div>
+
+<div class="event">
+<div class="year">2026</div>
+<h3>Digital kulturarv</h3>
+<p>Historiene bevares for kommende generasjoner.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="library">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Historisk bibliotek</h2>
+</div>
+
+<div class="library-grid">
+
+<div class="library-item">
+<h3>📚 Bøker</h3>
+</div>
+
+<div class="library-item">
+<h3>📰 Aviser</h3>
+</div>
+
+<div class="library-item">
+<h3>🧾 Kilder</h3>
+</div>
+
+<div class="library-item">
+<h3>🗺 Kart</h3>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+<h4>Ramiras Archive</h4>
+<p>
+Digital bevaring av lokalhistorie, slektshistorie
+og kulturarv.
+</p>
+</div>
+
+<div>
+<h4>Arkivet</h4>
+<ul>
+<li><a href="#">Artikler</a></li>
+<li><a href="#">Slektsforskning</a></li>
+<li><a href="#">Dokumenter</a></li>
+</ul>
+</div>
+
+<div>
+<h4>Historie</h4>
+<ul>
+<li><a href="#">Stavanger</a></li>
+<li><a href="#">Rogaland</a></li>
+<li><a href="#">Fotografier</a></li>
+</ul>
+</div>
+
+<div>
+<h4>Kontakt</h4>
+<ul>
+<li><a href="#">E-post</a></li>
+<li><a href="#">Facebook</a></li>
+<li><a href="#">GitHub</a></li>
+</ul>
+</div>
+
+</div>
+
+</footer>
+
+</body>
+</html>
