@@ -300,21 +300,12 @@ Open Chronicle
 </a>
 
 </article>
-
-<div id="visitor-counter" style="text-align:center; margin:30px 0;">
-  Besøkende: <span id="count">Laster...</span>
+<div style="text-align:center; margin:30px 0;">
+<script type="text/javascript"
+src="//counter.websiteout.com/js/36/0/0/0">
+</script>
 </div>
 
-<script>
-fetch('https://api.countapi.xyz/hit/ramiras-homepage/visits')
-  .then(response => response.json())
-  .then(data => {
-    document.getElementById('count').textContent = data.value;
-  })
-  .catch(() => {
-    document.getElementById('count').textContent = 'Ikke tilgjengelig';
-  });
-</script>
 </section>
 
 </main>
