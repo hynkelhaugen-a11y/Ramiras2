@@ -289,6 +289,7 @@ dokumenter og historier fra Haugen- og Hiim-slektene.
    rel="noopener noreferrer">
 Open Chronicle
 </a>
+
 </article>
 
 <article class="card book-card">
@@ -305,5 +306,24 @@ Open Chronicle
 
 </article>
 
-<p>
-<strong>Sjakk uten grenser<
+<div id="visitor-counter" style="text-align:center; margin:30px 0;">
+  Besøkende: <span id="count">Laster...</span>
+</div>
+
+<script>
+fetch('https://api.countapi.xyz/hit/ramiras-homepage/visits')
+  .then(response => response.json())
+  .then(data => {
+    document.getElementById('count').textContent = data.value;
+  });
+</script>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Ramiras</p>
+</footer>
+
+</body>
+</html>
