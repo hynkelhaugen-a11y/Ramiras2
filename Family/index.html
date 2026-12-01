@@ -8,121 +8,234 @@
 
 <style>
 
-body{
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
     font-family: Arial, Helvetica, sans-serif;
-    background:#f4f6f8;
-    color:#333;
-    margin:0;
+    background: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
 }
 
-.container{
-    max-width:1200px;
-    margin:auto;
-    padding:40px 20px;
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
 }
 
-.page-title{
-    text-align:center;
-    margin-bottom:40px;
+header {
+    text-align: center;
+    margin-bottom: 50px;
 }
 
-.page-title h1{
-    margin-bottom:10px;
-    color:#244b73;
+header h1 {
+    color: #244b73;
+    margin-bottom: 10px;
 }
 
-.page-title p{
-    color:#666;
+header p {
+    color: #666;
 }
 
+/* Cards */
 
-/* TOP CARDS */
-
-.top-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
-    gap:25px;
-    margin-bottom:50px;
+.top-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
 }
 
-.card{
-    background:white;
-    border-radius:14px;
-    padding:25px;
-    box-shadow:0 3px 12px rgba(0,0,0,.08);
-    transition:.25s;
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    transition: 0.2s;
 }
 
-.card:hover{
-    transform:translateY(-4px);
+.card:hover {
+    transform: translateY(-4px);
 }
 
-.books{
-    border-top:5px solid #7c4dff;
+.books {
+    border-top: 5px solid #7c4dff;
 }
 
-.news{
-    border-top:5px solid #2196f3;
+.news {
+    border-top: 5px solid #2196f3;
 }
 
-.card h3{
-    margin-top:0;
+/* Heritage */
+
+h2.section-title {
+    margin-bottom: 25px;
+    color: #244b73;
 }
 
-.card h4{
-    margin-bottom:10px;
+.heritage-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
 }
 
-
-/* HERITAGE */
-
-.section-heading{
-    margin-bottom:25px;
-    color:#244b73;
+.heritage-card {
+    background: white;
+    border-radius: 12px;
+    padding: 22px;
+    border-top: 5px solid #f59e0b;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    transition: 0.2s;
 }
 
-.heritage-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:20px;
+.heritage-card:hover {
+    transform: translateY(-4px);
 }
 
-.heritage-card{
-    background:white;
-    border-radius:14px;
-    padding:22px;
-    box-shadow:0 3px 12px rgba(0,0,0,.08);
-    border-top:5px solid #f59e0b;
-    transition:.25s;
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    background: #244b73;
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 6px;
 }
 
-.heritage-card:hover{
-    transform:translateY(-4px);
+.btn:hover {
+    background: #183a5d;
 }
 
-
-/* BUTTONS */
-
-.btn{
-    display:inline-block;
-    margin-top:15px;
-    padding:10px 16px;
-    background:#244b73;
-    color:white;
-    text-decoration:none;
-    border-radius:6px;
+.center {
+    text-align: center;
+    margin-top: 40px;
 }
 
-.btn:hover{
-    background:#183a5d;
+/* Footer */
+
+footer {
+    margin-top: 60px;
+    background: #244b73;
+    color: white;
+    text-align: center;
+    padding: 20px;
 }
 
-.center{
-    text-align:center;
-    margin-top:40px;
-}
+</style>
+</head>
 
+<body>
 
-/* FOOTER */
+<div class="container">
 
-footer
+    <header>
+        <h1>✨ Highlights</h1>
+        <p>
+            Reviews, discoveries and heritage stories from the Ramiras archives.
+        </p>
+    </header>
+
+    <div class="top-grid">
+
+        <div class="card books">
+            <h3>📚 Book Review</h3>
+
+            <h4>Ragnhild Tregagås</h4>
+
+            <p>
+                Les den skremmende og groteske historien om Norges første
+                hekseprosess i bygdene min farfar bodde som liten.
+            </p>
+
+            <a class="btn"
+               href="https://sagablikk.blogspot.com/2026/10/ragnhild-tregagas-norges-frste.html"
+               target="_blank">
+               Read More
+            </a>
+        </div>
+
+        <div class="card news">
+            <h3>📰 Interesting News</h3>
+
+            <p>
+                Recent discoveries, unusual stories, chess news,
+                music news and other interesting findings.
+            </p>
+
+            <a class="btn" href="#">
+                Latest News
+            </a>
+        </div>
+
+    </div>
+
+    <h2 class="section-title">🏛 Heritage Articles</h2>
+
+    <div class="heritage-grid">
+
+        <div class="heritage-card">
+            <h4>🏰 Hulleborg og Kokeboken</h4>
+
+            <p>
+                Historien om Hulleborg og den bemerkelsesverdige kokeboken.
+            </p>
+
+            <a class="btn"
+               href="https://haugen-hiim-offentlig.appreciativefir2.chatgpt.site/hiim.html#hulleborg"
+               target="_blank">
+               Open Article
+            </a>
+        </div>
+
+        <div class="heritage-card">
+            <h4>🎙 Stavangers første plateartist</h4>
+
+            <p>
+                Les historien om en av pionerene i Stavangers musikkhistorie.
+            </p>
+
+            <a class="btn"
+               href="https://haugen-hiim-offentlig.appreciativefir2.chatgpt.site/henriksen.html#jens-andreas-larsen"
+               target="_blank">
+               Open Article
+            </a>
+        </div>
+
+        <div class="heritage-card">
+            <h4>🏛 Fra Skjørestad til Hospitalgata</h4>
+
+            <p>
+                Historien om Siri Johanna, Skjørestad og den Kombinerede Innretning.
+            </p>
+
+            <a class="btn"
+               href="https://haugen-hiim-offentlig.appreciativefir2.chatgpt.site/henriksen.html#siri-johanna"
+               target="_blank">
+               Open Article
+            </a>
+        </div>
+
+    </div>
+
+    <div class="center">
+        <a class="btn"
+           href="https://haugen-hiim-offentlig.appreciativefir2.chatgpt.site/"
+           target="_blank">
+           Open Heritage Chronicle
+        </a>
+    </div>
+
+</div>
+
+<footer>
+    Ramiras Archive • Highlights
+</footer>
+
+</body>
+</html>
