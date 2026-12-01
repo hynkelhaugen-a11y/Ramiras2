@@ -1,117 +1,128 @@
-<div class="hotstuff">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <h2>🔥 Hot Stuff</h2>
+<title>Highlights | Ramiras Archive</title>
 
-    <p class="intro">
-        Reviews, discoveries and heritage stories from the Ramiras archives.
-    </p>
+<style>
 
-    <!-- BOOK REVIEWS -->
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f6f8;
+    color:#333;
+    margin:0;
+}
 
-    <div class="category books">
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+}
 
-        <h3>📚 Book Reviews</h3>
+.page-title{
+    text-align:center;
+    margin-bottom:40px;
+}
 
-        <div class="article">
+.page-title h1{
+    margin-bottom:10px;
+    color:#244b73;
+}
 
-            <h4>Ragnhild Tregagås</h4>
+.page-title p{
+    color:#666;
+}
 
-            <p>
-                Les den skremmende og groteske historien om Norges første hekseprosess
-                i bygdene min farfar bodde som liten.
-            </p>
 
-            <a href="https://sagablikk.blogspot.com/2026/10/ragnhild-tregagas-norges-frste.html"
-               target="_blank"
-               class="smallbutton">
-                Read More
-            </a>
+/* TOP CARDS */
 
-        </div>
+.top-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+    margin-bottom:50px;
+}
 
-    </div>
+.card{
+    background:white;
+    border-radius:14px;
+    padding:25px;
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+    transition:.25s;
+}
 
-    <!-- NEWS -->
+.card:hover{
+    transform:translateY(-4px);
+}
 
-    <div class="category news">
+.books{
+    border-top:5px solid #7c4dff;
+}
 
-        <h3>📰 Interesting News</h3>
+.news{
+    border-top:5px solid #2196f3;
+}
 
-        <p>
-            Recent discoveries, unusual stories, chess news,
-            music news and other interesting findings.
-        </p>
+.card h3{
+    margin-top:0;
+}
 
-        <a href="#" class="smallbutton">
-            Latest News
-        </a>
+.card h4{
+    margin-bottom:10px;
+}
 
-    </div>
 
-    <!-- HERITAGE -->
+/* HERITAGE */
 
-    <div class="category heritage">
+.section-heading{
+    margin-bottom:25px;
+    color:#244b73;
+}
 
-        <h3>🏛 Heritage Articles</h3>
+.heritage-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
 
-        <div class="heritage-grid">
+.heritage-card{
+    background:white;
+    border-radius:14px;
+    padding:22px;
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+    border-top:5px solid #f59e0b;
+    transition:.25s;
+}
 
-            <div class="heritage-card">
+.heritage-card:hover{
+    transform:translateY(-4px);
+}
 
-                <h4>🏰 Hulleborg og Kokeboken</h4>
 
-                <p>
-                    Sjekk historien om Hulleborg og den bemerkelsesverdige kokeboken.
-                </p>
+/* BUTTONS */
 
-                <a href="https://haugen-hiim-offentlig.appreciativefir2.chatgpt.site/hiim.html#hulleborg"
-                   target="_blank"
-                   class="smallbutton">
-                    Open Article
-                </a>
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 16px;
+    background:#244b73;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+}
 
-            </div>
+.btn:hover{
+    background:#183a5d;
+}
 
-            <div class="heritage-card">
+.center{
+    text-align:center;
+    margin-top:40px;
+}
 
-                <h4>🎙 Stavangers første plateartist</h4>
 
-                <p>
-                    Les historien om en av pionerene i Stavangers musikkhistorie.
-                </p>
+/* FOOTER */
 
-                <a href="https://haugen-hiim-offentlig.appreciativefir2.chatgpt.site/henriksen.html#jens-andreas-larsen"
-                   target="_blank"
-                   class="smallbutton">
-                    Open Article
-                </a>
-
-            </div>
-
-            <div class="heritage-card">
-
-                <h4>🏛 Fra Skjørestad til Hospitalgata</h4>
-
-                <p>
-                    Historien om Siri Johanna, Skjørestad og den Kombinerede Innretning.
-                </p>
-
-                <a href="https://haugen-hiim-offentlig.appreciativefir2.chatgpt.site/henriksen.html#siri-johanna"
-                   target="_blank"
-                   class="smallbutton">
-                    Open Article
-                </a>
-
-            </div>
-
-        </div>
-
-        <a class="mainbutton"
-           href="https://haugen-hiim-offentlig.appreciativefir2.chatgpt.site/"
-           target="_blank">
-            Open Heritage Chronicle
-        </a>
-
-    </div>
-
-</div>
+footer
