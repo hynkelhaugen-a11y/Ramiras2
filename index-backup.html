@@ -1,1 +1,309 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
+<title>Ramiras | Chess, Music & Family History</title>
+
+<meta name="description"
+      content="Ramiras brings together correspondence chess, Norwegian chess history, music, genealogy and family history.">
+
+<link rel="icon" href="data:,">
+
+<style>
+
+:root{
+    --dark:#0f172a;
+    --nav:#1e293b;
+    --bg:#f5f7fa;
+    --card:#ffffff;
+    --primary:#0369a1;
+    --primary-hover:#075985;
+    --text:#222222;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    font-family:Segoe UI, Arial, sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.7;
+}
+
+.skip-link{
+    position:absolute;
+    left:-9999px;
+}
+
+.skip-link:focus{
+    left:10px;
+    top:10px;
+    background:white;
+    color:black;
+    padding:12px;
+    border:2px solid black;
+    z-index:1000;
+}
+
+header{
+    background:var(--dark);
+    color:white;
+    text-align:center;
+    padding:5rem 1rem;
+}
+
+header h1{
+    margin:0;
+    font-size:clamp(2.5rem,8vw,4.5rem);
+}
+
+header p{
+    margin-top:1rem;
+    font-size:1.25rem;
+}
+
+nav{
+    background:var(--nav);
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:.5rem;
+    padding:.75rem;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    padding:14px 20px;
+    border-radius:8px;
+}
+
+nav a:hover,
+nav a:focus-visible{
+    background:#334155;
+    outline:3px solid #38bdf8;
+    outline-offset:2px;
+}
+
+main{
+    max-width:1200px;
+    margin:auto;
+    padding:2rem 1rem;
+}
+
+.intro{
+    max-width:900px;
+    margin:0 auto 3rem;
+    text-align:center;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:2rem;
+}
+
+.card{
+    background:var(--card);
+    border-radius:12px;
+    padding:2rem;
+    box-shadow:0 4px 14px rgba(0,0,0,.08);
+}
+
+.card h2{
+    margin-top:0;
+    color:var(--dark);
+}
+
+.button{
+    display:inline-block;
+    margin-top:1rem;
+    padding:12px 20px;
+    background:var(--primary);
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:600;
+}
+
+.button:hover,
+.button:focus-visible{
+    background:var(--primary-hover);
+    outline:3px solid var(--primary-hover);
+    outline-offset:2px;
+}
+
+/* Bokkort */
+
+.book-card{
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.book-card img{
+    width:160px;
+    height:auto;
+    display:block;
+    margin:0 auto 1rem;
+    border-radius:4px;
+    box-shadow:0 3px 10px rgba(0,0,0,.18);
+}
+
+.book-card .button{
+    margin-top:0;
+}
+
+.about{
+    margin-top:3rem;
+    background:white;
+    padding:2rem;
+    border-radius:12px;
+    box-shadow:0 4px 14px rgba(0,0,0,.08);
+}
+
+footer{
+    margin-top:3rem;
+    background:var(--dark);
+    color:white;
+    text-align:center;
+    padding:2rem 1rem;
+}
+
+</style>
+</head>
+
+<body>
+
+<a href="#content" class="skip-link">Skip to content</a>
+
+<header>
+    <h1>Ramiras</h1>
+    <p>Chess • Music • Family History</p>
+</header>
+
+<nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="CorrespondenceChess/">Correspondence Chess</a>
+    <a href="Chess/">Sjakk</a>
+    <a href="Music/">Music</a>
+    <a href="Family/">Family</a>
+    <a href="guestbook.html">Gjestebok</a>
+</nav>
+
+<main id="content">
+
+<section class="intro">
+
+<p>
+Welcome to Ramiras, a personal website bringing together
+correspondence chess, Norwegian chess history, music,
+family heritage and personal memories collected over a lifetime.
+</p>
+
+<p>
+The site contains selected games, articles, photographs,
+genealogical research, historical material and information
+about the book <em>Chess Without Borders</em>.
+</p>
+
+</section>
+
+<section class="cards">
+
+<article class="card">
+<h2>♔ Correspondence Chess</h2>
+
+<p>
+ICCF tournaments, games and analytical experience from decades
+of play and study.
+</p>
+
+<a class="button" href="CorrespondenceChess/">
+Enter Correspondence Chess
+</a>
+</article>
+
+<article class="card">
+<h2>♟ Sjakk</h2>
+
+<p>
+Norsk sjakkhistorie, turneringer, partier,
+analyser, artikler og historiske tilbakeblikk.
+</p>
+
+<a class="button" href="Chess/">
+Enter Sjakk
+</a>
+</article>
+
+<article class="card">
+<h2>🎵 Music</h2>
+
+<p>
+Favourite recordings, musicians, concerts
+and musical interests collected over many years.
+</p>
+
+<a class="button" href="Music/">
+Enter Music
+</a>
+</article>
+
+<article class="card">
+<h2>👨‍👩‍👧 Hot Stuff</h2>
+
+<p>
+Books, movies, reviews, memories
+and other personal interests.
+</p>
+
+<a class="button" href="Family/">
+Enter Hot Stuff
+</a>
+</article>
+
+<article class="card">
+<h2>📖 Haugen–Hiim Krøniken</h2>
+
+<p>
+Familiehistorie, slektsforskning, fotografier,
+dokumenter og historier fra Haugen- og Hiim-slektene.
+</p>
+
+<a class="button"
+   href="https://haugen-hiim-offentlig.appreciativefir2.chatgpt.site/"
+   target="_blank"
+   rel="noopener noreferrer">
+Open Chronicle
+</a>
+</article>
+
+<article class="card book-card">
+
+<a href="CorrespondenceChess/sjakk-uten-grenser.html">
+    <img src="images/sjakk-uten-grenser.jpg"
+         alt="Sjakk uten grenser">
+</a>
+
+<a class="button"
+   href="CorrespondenceChess/sjakk-uten-grenser.html">
+   Sjakk uten grenser
+</a>
+
+</article>
+
+<p>
+<strong>Sjakk uten grenser<
