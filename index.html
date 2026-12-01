@@ -310,6 +310,9 @@ fetch('https://api.countapi.xyz/hit/ramiras-homepage/visits')
   .then(response => response.json())
   .then(data => {
     document.getElementById('count').textContent = data.value;
+  })
+  .catch(() => {
+    document.getElementById('count').textContent = 'Ikke tilgjengelig';
   });
 </script>
 </section>
