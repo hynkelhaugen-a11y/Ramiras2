@@ -67,8 +67,7 @@ header h1{
 }
 
 header p{
-    margin-top:.5rem;
-    margin-bottom:0;
+    margin:.5rem 0 0;
     font-size:1.1rem;
 }
 
@@ -126,6 +125,15 @@ main{
     color:var(--dark);
 }
 
+.card img{
+    width:140px;
+    height:auto;
+    display:block;
+    margin:1rem auto;
+    border-radius:4px;
+    box-shadow:0 3px 10px rgba(0,0,0,.18);
+}
+
 .button{
     display:inline-block;
     margin-top:1rem;
@@ -144,29 +152,8 @@ main{
     outline-offset:2px;
 }
 
-.book-card{
+.center{
     text-align:center;
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    align-items:center;
-}
-
-.book-card img{
-    width:160px;
-    height:auto;
-    display:block;
-    margin:0 auto;
-    border-radius:4px;
-    box-shadow:0 3px 10px rgba(0,0,0,.18);
-}
-
-.about{
-    margin-top:2rem;
-    background:white;
-    padding:2rem;
-    border-radius:12px;
-    box-shadow:0 4px 14px rgba(0,0,0,.08);
 }
 
 footer{
@@ -219,80 +206,93 @@ about the book <em>Chess Without Borders</em>.
 <section class="cards">
 
 <article class="card">
-<h2>♔ Correspondence Chess</h2>
+    <h2>♔ Correspondence Chess</h2>
 
-<p>
-ICCF tournaments, games and analytical experience from decades
-of play and study.
-</p>
+    <p>
+    ICCF tournaments, games and analytical experience from decades
+    of play and study.
+    </p>
 
-<a class="button" href="CorrespondenceChess/">
-Enter Correspondence Chess
-</a>
+    <a class="button" href="CorrespondenceChess/">
+        Enter Correspondence Chess
+    </a>
 </article>
 
 <article class="card">
-<h2>♟ Sjakk</h2>
+    <h2>♟ Sjakk</h2>
 
-<p>
-Norsk sjakkhistorie, turneringer, partier,
-analyser, artikler og historiske tilbakeblikk.
-</p>
+    <p>
+    Norsk sjakkhistorie, turneringer, partier,
+    analyser, artikler og historiske tilbakeblikk.
+    </p>
 
-<a class="button" href="Chess/">
-Enter Sjakk
-</a>
+    <a class="button" href="Chess/">
+        Enter Sjakk
+    </a>
 </article>
 
 <article class="card">
-<h2>🎵 Music</h2>
+    <h2>🎵 Music</h2>
 
-<p>
-Favourite recordings, musicians, concerts
-and musical interests collected over many years.
-</p>
+    <p>
+    Favourite recordings, musicians, concerts
+    and musical interests collected over many years.
+    </p>
 
-<a class="button" href="Music/">
-Enter Music
-</a>
+    <a class="button" href="Music/">
+        Enter Music
+    </a>
 </article>
 
 <article class="card">
-<h2>👨‍👩‍👧 Hot Stuff</h2>
+    <h2>👨‍👩‍👧 Hot Stuff</h2>
 
-<p>
-Books, movies, reviews, memories
-and other personal interests.
-</p>
+    <p>
+    Books, movies, reviews, memories
+    and other personal interests.
+    </p>
 
-<a class="button" href="Family/">
-Enter Hot Stuff
-</a>
+    <a class="button" href="Family/">
+        Enter Hot Stuff
+    </a>
 </article>
 
 <article class="card">
-<h2>📖 Haugen–Hiim Krøniken</h2>
+    <h2>📖 Haugen–Hiim Krøniken</h2>
 
-<p>
-Familiehistorie, slektsforskning, fotografier,
-dokumenter og historier fra Haugen- og Hiim-slektene.
-</p>
+    <p>
+    Familiehistorie, slektsforskning, fotografier,
+    dokumenter og historier fra Haugen- og Hiim-slektene.
+    </p>
 
-<a class="button"
-   href="https://haugen-hiim-offentlig.appreciativefir2.chatgpt.site/"
-   target="_blank"
-   rel="noopener noreferrer">
-   Open Chronicle
-</a>
-
+    <a class="button"
+       href="https://haugen-hiim-offentlig.appreciativefir2.chatgpt.site/"
+       target="_blank"
+       rel="noopener noreferrer">
+       Open Chronicle
+    </a>
 </article>
 
-<article class="card book-card">
+<article class="card">
 
-<a href="CorrespondenceChess/sjakk-uten-grenser.html">
-    <img src="images/sjakk-uten-grenser.jpg"
-         alt="Sjakk uten grenser">
-</a>
+    <h2>📘 Chess Without Borders</h2>
+
+    <p>
+    Information about the book <em>Chess Without Borders</em>,
+    its background, reviews, photographs and publication history.
+    </p>
+
+    <a href="CorrespondenceChess/sjakk-uten-grenser.html">
+        <img src="images/sjakk-uten-grenser.jpg"
+             alt="Chess Without Borders">
+    </a>
+
+    <div class="center">
+        <a class="button"
+           href="CorrespondenceChess/sjakk-uten-grenser.html">
+           Open Book Section
+        </a>
+    </div>
 
 </article>
 
