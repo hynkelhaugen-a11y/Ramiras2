@@ -128,7 +128,7 @@ Partier, turneringer, minner og norsk sjakkhistorie
 <nav>
     <a href="../index.html">Hjem</a>
     <a href="../CorrespondenceChess/">Correspondence Chess</a>
-    <a href="../music.html">Musikk</a>
+    <a href="/Ramiras2/Music/index.html">Åpne Music →</a>
     <a href="../Family/">Slekt</a>
 </nav>
 
@@ -190,11 +190,11 @@ Stavanger
 </div>
 
 <div class="card">
-<h2>♜ Randaberg Sjakklubb</h2>
+<h2>♜ Randaberg og noko attåt</h2>
 <p>
-Historien om Randaberg Sjakklubb fra etableringen i 1979,
-med klubbhistorie, profiler, turneringer, postsjakk,
-bilder, partier og minner fra et aktivt sjakkmiljø i Rogaland.
+Partier fra Randaberg Sjakklubb fra etableringen i 1969,
+og videre med partier og minner fra et aktivt sjakkmiljø i Rogaland
+og Trondheim.    
 </p>
 <a class="button" href="Randaberg.htm">
 Åpne Randaberg Sjakklubb
@@ -215,12 +215,17 @@ bilder, partier og minner fra et aktivt sjakkmiljø i Rogaland.
 </div> 
 
 <div class="card">
-<h2>📖 Fister Grand Prix</h2>
-<p>
-Flotte partier og mye god fisk!
-</p>
-<a class="button" href="Partier/GrandPrix/fisterGP.html">Fister GP
-</a>
+    <h2>🏆 Turneringer</h2>
+
+    <p>
+        Resultater, bilder, tabeller og partier fra
+        Norgesmesterskap, Randaberg-turneringer,
+        internasjonale mesterskap og andre arrangementer.
+    </p>
+
+    <a class="button" href="Turneringer/">
+        Åpne turneringsarkiv
+    </a>
 </div>
 
 <div class="card">
